@@ -15,11 +15,11 @@ local options = {
 if platform.is_win then
    options.ssh_domains = {
       {
-         name = 'ssh:wsl',
-         username = 'kevin',
-         remote_address = 'localhost',
+         name = 'ssh:kers.site',
+         username = 'ker0123',
+         remote_address = 'kers.site',
          multiplexing = 'None',
-         default_prog = { 'fish', '-l' },
+         default_prog = { 'bash', '-l' },
          assume_shell = 'Posix',
       },
    }
