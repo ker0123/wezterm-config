@@ -19,10 +19,6 @@ return {
    default_cursor_style = 'BlinkingBlock',
    cursor_blink_rate = 650,
 
-   -- init col & row
-   initial_cols = 128,
-   initial_rows = 32,
-
    -- color scheme
    colors = colors,
 
