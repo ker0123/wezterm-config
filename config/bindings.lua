@@ -93,11 +93,11 @@ local keys = {
    -- resize panes
    {
       key = 'p',
-      mods = 'CTRL',
+      mods = mod.SUPER_REV,
       action = act.ActivateKeyTable({
          name = 'resize_pane',
          one_shot = false,
-         timeout_milliseconds = 1000,
+         timeout_milliseconds = 3000,
       }),
    },
 }
