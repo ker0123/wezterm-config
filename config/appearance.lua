@@ -21,7 +21,7 @@ return {
 
    -- init col & row
    initial_cols = 128,
-   initial_rows = 64,
+   initial_rows = 32,
 
    -- color scheme
    colors = colors,
