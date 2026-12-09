@@ -3,7 +3,16 @@ local platform = require('utils.platform')
 ---@type Config
 local options = {
    -- ref: https://wezfurlong.org/wezterm/config/lua/SshDomain.html
-   ssh_domains = {},
+   ssh_domains = {
+      {
+         name = 'ker0123@kers.site',
+         username = 'ker0123',
+         remote_address = 'kers.site',
+         multiplexing = 'None',
+         default_prog = { 'bash', '-l' },
+         assume_shell = 'Posix',
+      },
+   },
 
    -- ref: https://wezfurlong.org/wezterm/multiplexing.html#unix-domains
    unix_domains = {
@@ -17,35 +26,5 @@ local options = {
    -- ref: https://wezfurlong.org/wezterm/config/lua/WslDomain.html
    wsl_domains = {},
 }
-
-if platform.is_win then
-   options.ssh_domains = {
-      {
-         name = 'ssh:kers.site',
-         username = 'ker0123',
-         remote_address = 'kers.site',
-         multiplexing = 'None',
-         default_prog = { 'bash', '-l' },
-         assume_shell = 'Posix',
-      },
-   }
-
-   options.wsl_domains = {
-      {
-         name = 'wsl:ubuntu-fish',
-         distribution = 'Ubuntu',
-         username = 'kevin',
-         default_cwd = '/home/kevin',
-         default_prog = { 'fish', '-l' },
-      },
-      {
-         name = 'wsl:ubuntu-bash',
-         distribution = 'Ubuntu',
-         username = 'kevin',
-         default_cwd = '/home/kevin',
-         default_prog = { 'bash', '-l' },
-      },
-   }
-end
 
 return options
