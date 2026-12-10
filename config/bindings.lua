@@ -19,6 +19,21 @@ elseif platform.is_win or platform.is_linux then
    mod.MAIN_UP = 'CTRL|SHIFT'
 end
 
+-- key to enter/leave a modal key table.
+-- CTRL+G would read nicer, but it is `abort` in readline/zsh and in many TUIs,
+-- and binding it here would steal it from every pane, not just the locked one.
+local LOCK_KEY = { key = 'l', mods = mod.MAIN_BTM }
+
+-- modes are mutually exclusive: clear the stack first, so that only the global
+-- `keys` and the active mode are in effect (no leaking into a previous mode)
+local function enter_mode(name, timeout_milliseconds)
+   local args = { name = name, one_shot = false }
+   if timeout_milliseconds then
+      args.timeout_milliseconds = timeout_milliseconds
+   end
+   return act.Multiple({ act.ClearKeyTableStack, act.ActivateKeyTable(args) })
+end
+
 -- stylua: ignore
 ---@type Key[]
 local keys = {
@@ -100,13 +115,37 @@ local keys = {
    {
       key = 'p',
       mods = mod.MAIN_BTM,
-      action = act.ActivateKeyTable({
-         name = 'resize_pane',
-         one_shot = false,
-         timeout_milliseconds = 3000,
-      }),
+      action = enter_mode('resize_pane', 3000),
+   },
+   -- lock: disable every wezterm shortcut, all keys go straight to the shell
+   {
+      key = LOCK_KEY.key,
+      mods = LOCK_KEY.mods,
+      action = enter_mode('lock'),
    },
 }
+
+-- rebind every entry of `keys` inside the lock table as "send it to the pane",
+-- so that all wezterm shortcuts pass through; keys without a binding in `keys`
+-- already pass through untouched
+local function make_lock_table()
+   local t = {}
+   for _, k in ipairs(keys) do
+      local mods = k.mods or 'NONE'
+      if mods ~= 'LEADER' then
+         t[#t + 1] = {
+            key = k.key,
+            mods = mods,
+            action = act.SendKey({ key = k.key, mods = mods }),
+         }
+      end
+   end
+   -- leaving the mode: same key as entering, overrides the entry generated above.
+   -- NOTE: the leader is matched before any key table, so it still swallows the
+   -- next key while locked; drop `leader` if you don't use LEADER bindings.
+   t[#t + 1] = { key = LOCK_KEY.key, mods = LOCK_KEY.mods, action = 'PopKeyTable' }
+   return t
+end
 
 -- stylua: ignore
 ---@type table<string, Key[]>
@@ -126,6 +165,7 @@ local key_tables = {
       { key = 'Escape', action = 'PopKeyTable' },
       { key = 'q',      action = 'PopKeyTable' },
    },
+   lock = make_lock_table(),
 }
 
 ---@type MouseBinding[]
