@@ -5,12 +5,18 @@ local act = wezterm.action
 
 local mod = {}
 
+-- named after the key position, not the actual key name:
+-- MAIN:     main modifier (win: Ctrl, mac: Cmd)
+-- MAIN_BTM: main + the other modifier on the bottom row (win: Alt, mac: Ctrl)
+-- MAIN_UP:  main + Shift on the row above
 if platform.is_mac then
-   mod.SUPER = 'SUPER'
-   mod.SUPER_REV = 'SUPER|CTRL'
+   mod.MAIN = 'SUPER'
+   mod.MAIN_BTM = 'SUPER|CTRL'
+   mod.MAIN_UP = 'SUPER|SHIFT'
 elseif platform.is_win or platform.is_linux then
-   mod.SUPER = 'CTRL' -- to not conflict with Windows key shortcuts
-   mod.SUPER_REV = 'CTRL|ALT'
+   mod.MAIN = 'CTRL' -- to not conflict with Windows key shortcuts
+   mod.MAIN_BTM = 'CTRL|ALT'
+   mod.MAIN_UP = 'CTRL|SHIFT'
 end
 
 -- stylua: ignore
@@ -22,10 +28,10 @@ local keys = {
    { key = 'F3', mods = 'NONE', action = act.ShowLauncher },
    { key = 'F11', mods = 'NONE',    action = act.ToggleFullScreen },
    { key = 'F12', mods = 'NONE',    action = act.ShowDebugOverlay },
-   { key = 'f',   mods = mod.SUPER, action = act.Search({ CaseInSensitiveString = '' }) },
+   { key = 'f',   mods = mod.MAIN, action = act.Search({ CaseInSensitiveString = '' }) },
    {
       key = 'u',
-      mods = mod.SUPER_REV,
+      mods = mod.MAIN_BTM,
       action = wezterm.action.QuickSelectArgs({
          label = 'open url',
          patterns = {
@@ -44,19 +50,19 @@ local keys = {
    },
 
    -- copy/paste --
-   { key = 'c',          mods = 'CTRL|SHIFT',  action = act.CopyTo('Clipboard') },
-   { key = 'v',          mods = 'CTRL|SHIFT',  action = act.PasteFrom('Clipboard') },
+   { key = 'c',          mods = mod.MAIN_UP,   action = act.CopyTo('Clipboard') },
+   { key = 'v',          mods = mod.MAIN_UP,   action = act.PasteFrom('Clipboard') },
 
    -- tabs --
    -- tabs: spawn+close
-   { key = 't',          mods = mod.SUPER,     action = act.SpawnTab('DefaultDomain') },
-   { key = 'w',          mods = mod.SUPER,     action = act.CloseCurrentTab({ confirm = false }) },
+   { key = 't',          mods = mod.MAIN,      action = act.SpawnTab('DefaultDomain') },
+   { key = 'w',          mods = mod.MAIN,      action = act.CloseCurrentTab({ confirm = false }) },
 
    -- tabs: navigation
    { key = '[',          mods = 'ALT',         action = act.ActivateTabRelative(-1) },
    { key = ']',          mods = 'ALT',         action = act.ActivateTabRelative(1) },
-   { key = '[',          mods = mod.SUPER_REV, action = act.MoveTabRelative(-1) },
-   { key = ']',          mods = mod.SUPER_REV, action = act.MoveTabRelative(1) },
+   { key = '[',          mods = mod.MAIN_BTM,  action = act.MoveTabRelative(-1) },
+   { key = ']',          mods = mod.MAIN_BTM,  action = act.MoveTabRelative(1) },
 
    -- tab: title
    { key = 'r',          mods = 'ALT',     action = act.EmitEvent('tabs.manual-update-tab-title') },
@@ -93,7 +99,7 @@ local keys = {
    -- resize panes
    {
       key = 'p',
-      mods = mod.SUPER_REV,
+      mods = mod.MAIN_BTM,
       action = act.ActivateKeyTable({
          name = 'resize_pane',
          one_shot = false,
@@ -136,7 +142,7 @@ local mouse_bindings = {
 return {
    disable_default_key_bindings = true,
    -- disable_default_mouse_bindings = true,
-   leader = { key = 'Space', mods = mod.SUPER_REV },
+   leader = { key = 'Space', mods = mod.MAIN_BTM },
    keys = keys,
    key_tables = key_tables,
    mouse_bindings = mouse_bindings,

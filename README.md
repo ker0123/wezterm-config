@@ -215,19 +215,22 @@
 
 ### All Key Bindings
 
-Most of the key bindings revolve around a <kbd>SUPER</kbd> and <kbd>SUPER_REV</kbd>(super reversed) keys.<br>
+Most of the key bindings revolve around a <kbd>MAIN</kbd> and a <kbd>MAIN_BTM</kbd> prefix.<br>
+They are named after the key position, not the actual key name.
 
 - On MacOs:
-  - <kbd>SUPER</kbd> ⇨ <kbd>Super</kbd>
-  - <kbd>SUPER_REV</kbd> ⇨ <kbd>Super</kbd>+<kbd>Ctrl</kbd>
+  - <kbd>MAIN</kbd> ⇨ <kbd>Cmd</kbd>
+  - <kbd>MAIN_BTM</kbd> ⇨ <kbd>Cmd</kbd>+<kbd>Ctrl</kbd>
+  - <kbd>MAIN_UP</kbd> ⇨ <kbd>Cmd</kbd>+<kbd>Shift</kbd>
 - On Windows and Linux
-  - <kbd>SUPER</kbd> ⇨ <kbd>Alt</kbd>
-  - <kbd>SUPER_REV</kbd> ⇨ <kbd>Alt</kbd>+<kbd>Ctrl</kbd>
+  - <kbd>MAIN</kbd> ⇨ <kbd>Ctrl</kbd>
+  - <kbd>MAIN_BTM</kbd> ⇨ <kbd>Ctrl</kbd>+<kbd>Alt</kbd>
+  - <kbd>MAIN_UP</kbd> ⇨ <kbd>Ctrl</kbd>+<kbd>Shift</kbd>
 
 > To avoid confusion when switching between different OS and to avoid conflicting<br>
 > with OS's built-in keyboard shortcuts.
 
-- On all platforms: <kbd>LEADER</kbd> ⇨ <kbd>SUPER_REV</kbd>+<kbd>Space</kbd>
+- On all platforms: <kbd>LEADER</kbd> ⇨ <kbd>MAIN_BTM</kbd>+<kbd>Space</kbd>
 
 #### Miscellaneous/Useful
 
@@ -240,8 +243,8 @@ Most of the key bindings revolve around a <kbd>SUPER</kbd> and <kbd>SUPER_REV</k
 | <kbd>F5</kbd>                     | `ShowLauncher` <sub>(workspaces only)</sub> |
 | <kbd>F11</kbd>                    | `ToggleFullScreen`                          |
 | <kbd>F12</kbd>                    | `ShowDebugOverlay`                          |
-| <kbd>SUPER</kbd>+<kbd>f</kbd>     | Search Text                                 |
-| <kbd>SUPER_REV</kbd>+<kbd>u</kbd> | Open URL                                    |
+| <kbd>MAIN</kbd>+<kbd>f</kbd>     | Search Text                                 |
+| <kbd>MAIN_BTM</kbd>+<kbd>u</kbd> | Open URL                                    |
 
 &nbsp;
 
@@ -258,9 +261,9 @@ Most of the key bindings revolve around a <kbd>SUPER</kbd> and <kbd>SUPER_REV</k
 
 | Keys                                   | Action                                                     |
 | -------------------------------------- | ---------------------------------------------------------- |
-| <kbd>SUPER</kbd>+<kbd>LeftArrow</kbd>  | Move cursor to Line Start                                  |
-| <kbd>SUPER</kbd>+<kbd>RightArrow</kbd> | Move cursor to Line End                                    |
-| <kbd>SUPER</kbd>+<kbd>Backspace</kbd>  | Clear Line <sub>(does not work in PowerShell or cmd)</sub> |
+| <kbd>MAIN</kbd>+<kbd>LeftArrow</kbd>  | Move cursor to Line Start                                  |
+| <kbd>MAIN</kbd>+<kbd>RightArrow</kbd> | Move cursor to Line End                                    |
+| <kbd>MAIN</kbd>+<kbd>Backspace</kbd>  | Clear Line <sub>(does not work in PowerShell or cmd)</sub> |
 
 &nbsp;
 
@@ -270,31 +273,31 @@ Most of the key bindings revolve around a <kbd>SUPER</kbd> and <kbd>SUPER_REV</k
 
 | Keys                              | Action                                |
 | --------------------------------- | ------------------------------------- |
-| <kbd>SUPER</kbd>+<kbd>t</kbd>     | `SpawnTab` <sub>(DefaultDomain)</sub> |
-| <kbd>SUPER_REV</kbd>+<kbd>t</kbd> | `SpawnTab` <sub>(WSL:Ubuntu)</sub>    |
-| <kbd>SUPER_REV</kbd>+<kbd>w</kbd> | `CloseCurrentTab`                     |
+| <kbd>MAIN</kbd>+<kbd>t</kbd>     | `SpawnTab` <sub>(DefaultDomain)</sub> |
+| <kbd>MAIN_BTM</kbd>+<kbd>t</kbd> | `SpawnTab` <sub>(WSL:Ubuntu)</sub>    |
+| <kbd>MAIN_BTM</kbd>+<kbd>w</kbd> | `CloseCurrentTab`                     |
 
 ##### Tabs: Navigation
 
 | Keys                              | Action         |
 | --------------------------------- | -------------- |
-| <kbd>SUPER</kbd>+<kbd>[</kbd>     | Next Tab       |
-| <kbd>SUPER</kbd>+<kbd>]</kbd>     | Previous Tab   |
-| <kbd>SUPER_REV</kbd>+<kbd>[</kbd> | Move Tab Left  |
-| <kbd>SUPER_REV</kbd>+<kbd>]</kbd> | Move Tab Right |
+| <kbd>MAIN</kbd>+<kbd>[</kbd>     | Next Tab       |
+| <kbd>MAIN</kbd>+<kbd>]</kbd>     | Previous Tab   |
+| <kbd>MAIN_BTM</kbd>+<kbd>[</kbd> | Move Tab Left  |
+| <kbd>MAIN_BTM</kbd>+<kbd>]</kbd> | Move Tab Right |
 
 ##### Tabs: Toggle Tab-bar
 
 | Keys                          | Action         |
 | ----------------------------- | -------------- |
-| <kbd>SUPER</kbd>+<kbd>9</kbd> | Toggle tab bar |
+| <kbd>MAIN</kbd>+<kbd>9</kbd> | Toggle tab bar |
 
 ##### Tabs: Title
 
 | Keys                              | Action             |
 | --------------------------------- | ------------------ |
-| <kbd>SUPER</kbd>+<kbd>0</kbd>     | Rename Current Tab |
-| <kbd>SUPER_REV</kbd>+<kbd>0</kbd> | Undo Rename        |
+| <kbd>MAIN</kbd>+<kbd>0</kbd>     | Rename Current Tab |
+| <kbd>MAIN_BTM</kbd>+<kbd>0</kbd> | Undo Rename        |
 
 &nbsp;
 
@@ -302,9 +305,9 @@ Most of the key bindings revolve around a <kbd>SUPER</kbd> and <kbd>SUPER_REV</k
 
 | Keys                          | Action                                                             |
 | ----------------------------- | ------------------------------------------------------------------ |
-| <kbd>SUPER</kbd>+<kbd>n</kbd> | `SpawnWindow`                                                      |
-| <kbd>SUPER</kbd>+<kbd>=</kbd> | Increase Window Size <sub>(disabled on Windows due to a bug)</sub> |
-| <kbd>SUPER</kbd>+<kbd>-</kbd> | Decrease Window Size <sub>(disabled on Windows due to a bug)</sub> |
+| <kbd>MAIN</kbd>+<kbd>n</kbd> | `SpawnWindow`                                                      |
+| <kbd>MAIN</kbd>+<kbd>=</kbd> | Increase Window Size <sub>(disabled on Windows due to a bug)</sub> |
+| <kbd>MAIN</kbd>+<kbd>-</kbd> | Decrease Window Size <sub>(disabled on Windows due to a bug)</sub> |
 
 &nbsp;
 
@@ -314,32 +317,32 @@ Most of the key bindings revolve around a <kbd>SUPER</kbd> and <kbd>SUPER_REV</k
 
 | Keys                               | Action                                           |
 | ---------------------------------- | ------------------------------------------------ |
-| <kbd>SUPER</kbd>+<kbd>\\</kbd>     | `SplitVertical` <sub>(CurrentPaneDomain)</sub>   |
-| <kbd>SUPER_REV</kbd>+<kbd>\\</kbd> | `SplitHorizontal` <sub>(CurrentPaneDomain)</sub> |
+| <kbd>MAIN</kbd>+<kbd>\\</kbd>     | `SplitVertical` <sub>(CurrentPaneDomain)</sub>   |
+| <kbd>MAIN_BTM</kbd>+<kbd>\\</kbd> | `SplitHorizontal` <sub>(CurrentPaneDomain)</sub> |
 
 ##### Panes: Zoom+Close Pane
 
 | Keys                              | Action                |
 | --------------------------------- | --------------------- |
-| <kbd>SUPER</kbd>+<kbd>Enter</kbd> | `TogglePaneZoomState` |
-| <kbd>SUPER</kbd>+<kbd>w</kbd>     | `CloseCurrentPane`    |
+| <kbd>MAIN</kbd>+<kbd>Enter</kbd> | `TogglePaneZoomState` |
+| <kbd>MAIN</kbd>+<kbd>w</kbd>     | `CloseCurrentPane`    |
 
 ##### Panes: Navigation
 
 | Keys                              | Action                  |
 | --------------------------------- | ----------------------- |
-| <kbd>SUPER_REV</kbd>+<kbd>k</kbd> | Move to Pane (Up)       |
-| <kbd>SUPER_REV</kbd>+<kbd>j</kbd> | Move to Pane (Down)     |
-| <kbd>SUPER_REV</kbd>+<kbd>h</kbd> | Move to Pane (Left)     |
-| <kbd>SUPER_REV</kbd>+<kbd>l</kbd> | Move to Pane (Right)    |
-| <kbd>SUPER_REV</kbd>+<kbd>p</kbd> | Swap with selected Pane |
+| <kbd>MAIN_BTM</kbd>+<kbd>k</kbd> | Move to Pane (Up)       |
+| <kbd>MAIN_BTM</kbd>+<kbd>j</kbd> | Move to Pane (Down)     |
+| <kbd>MAIN_BTM</kbd>+<kbd>h</kbd> | Move to Pane (Left)     |
+| <kbd>MAIN_BTM</kbd>+<kbd>l</kbd> | Move to Pane (Right)    |
+| <kbd>MAIN_BTM</kbd>+<kbd>p</kbd> | Swap with selected Pane |
 
 ##### Panes: Scroll Pane
 
 | Keys                          | Action                               |
 | ----------------------------- | ------------------------------------ |
-| <kbd>SUPER</kbd>+<kbd>u</kbd> | Scroll Lines up <sub>5 lines</sub>   |
-| <kbd>SUPER</kbd>+<kbd>d</kbd> | Scroll Lines down <sub>5 lines</sub> |
+| <kbd>MAIN</kbd>+<kbd>u</kbd> | Scroll Lines up <sub>5 lines</sub>   |
+| <kbd>MAIN</kbd>+<kbd>d</kbd> | Scroll Lines down <sub>5 lines</sub> |
 | <kbd>PageUp</kbd>             | Scroll Page up                       |
 | <kbd>PageDown</kbd>           | Scroll Page down                     |
 
@@ -349,11 +352,11 @@ Most of the key bindings revolve around a <kbd>SUPER</kbd> and <kbd>SUPER_REV</k
 
 | Keys                              | Action                       |
 | --------------------------------- | ---------------------------- |
-| <kbd>SUPER</kbd>+<kbd>/</kbd>     | Select Random Image          |
-| <kbd>SUPER</kbd>+<kbd>,</kbd>     | Cycle to next Image          |
-| <kbd>SUPER</kbd>+<kbd>.</kbd>     | Cycle to previous Image      |
-| <kbd>SUPER_REV</kbd>+<kbd>/</kbd> | Fuzzy select Image           |
-| <kbd>SUPER</kbd>+<kbd>b</kbd>     | Toggle background focus mode |
+| <kbd>MAIN</kbd>+<kbd>/</kbd>     | Select Random Image          |
+| <kbd>MAIN</kbd>+<kbd>,</kbd>     | Cycle to next Image          |
+| <kbd>MAIN</kbd>+<kbd>.</kbd>     | Cycle to previous Image      |
+| <kbd>MAIN_BTM</kbd>+<kbd>/</kbd> | Fuzzy select Image           |
+| <kbd>MAIN</kbd>+<kbd>b</kbd>     | Toggle background focus mode |
 
 &nbsp;
 
