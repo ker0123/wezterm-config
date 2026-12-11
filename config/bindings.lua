@@ -81,8 +81,19 @@ local keys = {
     -- tab: title
     { key = 'r', mods = 'ALT',        action = act.EmitEvent('tabs.manual-update-tab-title') },
 
-    -- workspaces
-    { key = 'w', mods = mod.MAIN_BTM, action = act.EmitEvent('workspaces.switch') },
+    -- workspaces: title
+    {
+        key = 'r',
+        mods = 'ALT|SHIFT',
+        action = act.PromptInputLine({
+            description = 'Enter new name for workspace',
+            action = wezterm.action_callback(function(window, _pane, line)
+                if line and line ~= '' then
+                    wezterm.mux.rename_workspace(window:active_workspace(), line)
+                end
+            end),
+        }),
+    },
 
     -- panes --
     -- panes: split panes

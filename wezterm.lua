@@ -2,7 +2,6 @@ local Config = require('config')
 
 require('events.left-status').setup()
 require('events.right-status').setup()
-require('events.workspaces').setup()
 require('events.tab-title').setup({
     hide_active_tab_unseen = true,
     unseen_icon = 'numbered_box',

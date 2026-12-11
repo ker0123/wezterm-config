@@ -11,7 +11,7 @@ M.setup = function()
                 { Foreground = { Color = '#fab387' } },
                 { Background = { Color = 'rgba(0, 0, 0, 0.4)' } },
                 { Attribute = { Intensity = 'Bold' } },
-                { Text = ICON_WORKSPACE .. '  ' .. window:active_workspace() },
+                { Text = window:active_workspace() .. ' ' .. ICON_WORKSPACE .. ' '},
                 'ResetAttributes',
             })
         )
