@@ -46,7 +46,6 @@
       > These options correspond to the APIs the `wgpu` crate (which powers WezTerm's gui in `WebGpu` mode)<br>
       > currently has support implemented for.<br>
       > See: <https://github.com/gfx-rs/wgpu#supported-platforms> for more info
-
       - Windows: `Dx12` > `Vulkan` > `OpenGl`
       - Linux: `Vulkan` > `OpenGl`
       - Mac: `Metal`
@@ -58,7 +57,6 @@
 ### Getting Started
 
 - #### Requirements:
-
   - <details>
       <summary><b>WezTerm</b></summary>
 
@@ -97,6 +95,7 @@
         ```sh
         choco install wezterm -y
         ```
+
       </details>
 
     - <details>
@@ -115,13 +114,14 @@
         scoop bucket add k https://github.com/KevinSilvester/scoop-bucket
         scoop install k/wezterm-nightly
         ```
+
       </details>
 
     > :bulb:<br>
     > Toast notifications don't work in non-portable installations.<br>
     > See issue <https://github.com/wez/wezterm/issues/5166> for more details
 
-    ---
+    ***
 
     **MacOS**
 
@@ -140,6 +140,7 @@
         sudo port selfupdate
         sudo port install wezterm
         ```
+
       </details>
 
     - <details>
@@ -156,9 +157,10 @@
         ```sh
         brew install --cask wezterm@nightly --no-quarantine --greedy-latest
         ```
+
       </details>
 
-    ---
+    ***
 
     **Linux**
 
@@ -187,12 +189,12 @@
     >
     > - <https://www.nerdfonts.com/#home>
     > - <https://github.com/ryanoasis/nerd-fonts?#font-installation>
+
     </details/>
 
 &nbsp;
 
 - #### Steps:
-
   1.  ```sh
       # On Windows and Unix systems
       git clone https://github.com/KevinSilvester/wezterm-config.git ~/.config/wezterm
@@ -205,9 +207,8 @@
 &nbsp;
 
 - #### Optional But Useful:
-
-  - [**`wezterm-types`**](https://github.com/DrKJeff16/wezterm-types): **Highly** recommend setting this up for type completion and inline 
-  documentation of every configuration option, events and actions method signatures, etc. Includes type definitions for some popular Wezterm plugins as well.
+  - [**`wezterm-types`**](https://github.com/DrKJeff16/wezterm-types): **Highly** recommend setting this up for type completion and inline
+    documentation of every configuration option, events and actions method signatures, etc. Includes type definitions for some popular Wezterm plugins as well.
 
 ---
 
@@ -232,15 +233,15 @@ They are named after the key position, not the actual key name.
 
 #### Miscellaneous/Useful
 
-| Keys                              | Action                                      |
-| --------------------------------- | ------------------------------------------- |
-| <kbd>F1</kbd>                     | `ActivateCopyMode`                          |
-| <kbd>F2</kbd>                     | `ActivateCommandPalette`                    |
-| <kbd>F3</kbd>                     | `ShowLauncher`                              |
-| <kbd>F4</kbd>                     | `ShowLauncher` <sub>(tabs only)</sub>       |
-| <kbd>F5</kbd>                     | `ShowLauncher` <sub>(workspaces only)</sub> |
-| <kbd>F11</kbd>                    | `ToggleFullScreen`                          |
-| <kbd>F12</kbd>                    | `ShowDebugOverlay`                          |
+| Keys                             | Action                                      |
+| -------------------------------- | ------------------------------------------- |
+| <kbd>F1</kbd>                    | `ActivateCopyMode`                          |
+| <kbd>F2</kbd>                    | `ActivateCommandPalette`                    |
+| <kbd>F3</kbd>                    | `ShowLauncher`                              |
+| <kbd>F4</kbd>                    | `ShowLauncher` <sub>(tabs only)</sub>       |
+| <kbd>F5</kbd>                    | `ShowLauncher` <sub>(workspaces only)</sub> |
+| <kbd>F11</kbd>                   | `ToggleFullScreen`                          |
+| <kbd>F12</kbd>                   | `ShowDebugOverlay`                          |
 | <kbd>MAIN</kbd>+<kbd>f</kbd>     | Search Text                                 |
 | <kbd>MAIN_BTM</kbd>+<kbd>u</kbd> | Open URL                                    |
 
@@ -257,8 +258,8 @@ They are named after the key position, not the actual key name.
 
 #### Cursor Movements
 
-| Keys                                   | Action                                                     |
-| -------------------------------------- | ---------------------------------------------------------- |
+| Keys                                  | Action                                                     |
+| ------------------------------------- | ---------------------------------------------------------- |
 | <kbd>MAIN</kbd>+<kbd>LeftArrow</kbd>  | Move cursor to Line Start                                  |
 | <kbd>MAIN</kbd>+<kbd>RightArrow</kbd> | Move cursor to Line End                                    |
 | <kbd>MAIN</kbd>+<kbd>Backspace</kbd>  | Clear Line <sub>(does not work in PowerShell or cmd)</sub> |
@@ -269,16 +270,16 @@ They are named after the key position, not the actual key name.
 
 ##### Tabs: Spawn+Close
 
-| Keys                              | Action                                |
-| --------------------------------- | ------------------------------------- |
+| Keys                             | Action                                |
+| -------------------------------- | ------------------------------------- |
 | <kbd>MAIN</kbd>+<kbd>t</kbd>     | `SpawnTab` <sub>(DefaultDomain)</sub> |
 | <kbd>MAIN_BTM</kbd>+<kbd>t</kbd> | `SpawnTab` <sub>(WSL:Ubuntu)</sub>    |
 | <kbd>MAIN_BTM</kbd>+<kbd>w</kbd> | `CloseCurrentTab`                     |
 
 ##### Tabs: Navigation
 
-| Keys                              | Action         |
-| --------------------------------- | -------------- |
+| Keys                             | Action         |
+| -------------------------------- | -------------- |
 | <kbd>MAIN</kbd>+<kbd>[</kbd>     | Next Tab       |
 | <kbd>MAIN</kbd>+<kbd>]</kbd>     | Previous Tab   |
 | <kbd>MAIN_BTM</kbd>+<kbd>[</kbd> | Move Tab Left  |
@@ -286,14 +287,14 @@ They are named after the key position, not the actual key name.
 
 ##### Tabs: Toggle Tab-bar
 
-| Keys                          | Action         |
-| ----------------------------- | -------------- |
+| Keys                         | Action         |
+| ---------------------------- | -------------- |
 | <kbd>MAIN</kbd>+<kbd>9</kbd> | Toggle tab bar |
 
 ##### Tabs: Title
 
-| Keys                              | Action             |
-| --------------------------------- | ------------------ |
+| Keys                             | Action             |
+| -------------------------------- | ------------------ |
 | <kbd>MAIN</kbd>+<kbd>0</kbd>     | Rename Current Tab |
 | <kbd>MAIN_BTM</kbd>+<kbd>0</kbd> | Undo Rename        |
 
@@ -301,8 +302,8 @@ They are named after the key position, not the actual key name.
 
 #### Windows
 
-| Keys                          | Action                                                             |
-| ----------------------------- | ------------------------------------------------------------------ |
+| Keys                         | Action                                                             |
+| ---------------------------- | ------------------------------------------------------------------ |
 | <kbd>MAIN</kbd>+<kbd>n</kbd> | `SpawnWindow`                                                      |
 | <kbd>MAIN</kbd>+<kbd>=</kbd> | Increase Window Size <sub>(disabled on Windows due to a bug)</sub> |
 | <kbd>MAIN</kbd>+<kbd>-</kbd> | Decrease Window Size <sub>(disabled on Windows due to a bug)</sub> |
@@ -313,22 +314,22 @@ They are named after the key position, not the actual key name.
 
 ##### Panes: Split Panes
 
-| Keys                               | Action                                           |
-| ---------------------------------- | ------------------------------------------------ |
+| Keys                              | Action                                           |
+| --------------------------------- | ------------------------------------------------ |
 | <kbd>MAIN</kbd>+<kbd>\\</kbd>     | `SplitVertical` <sub>(CurrentPaneDomain)</sub>   |
 | <kbd>MAIN_BTM</kbd>+<kbd>\\</kbd> | `SplitHorizontal` <sub>(CurrentPaneDomain)</sub> |
 
 ##### Panes: Zoom+Close Pane
 
-| Keys                              | Action                |
-| --------------------------------- | --------------------- |
+| Keys                             | Action                |
+| -------------------------------- | --------------------- |
 | <kbd>MAIN</kbd>+<kbd>Enter</kbd> | `TogglePaneZoomState` |
 | <kbd>MAIN</kbd>+<kbd>w</kbd>     | `CloseCurrentPane`    |
 
 ##### Panes: Navigation
 
-| Keys                              | Action                  |
-| --------------------------------- | ----------------------- |
+| Keys                             | Action                  |
+| -------------------------------- | ----------------------- |
 | <kbd>MAIN_BTM</kbd>+<kbd>k</kbd> | Move to Pane (Up)       |
 | <kbd>MAIN_BTM</kbd>+<kbd>j</kbd> | Move to Pane (Down)     |
 | <kbd>MAIN_BTM</kbd>+<kbd>h</kbd> | Move to Pane (Left)     |
@@ -337,19 +338,19 @@ They are named after the key position, not the actual key name.
 
 ##### Panes: Scroll Pane
 
-| Keys                          | Action                               |
-| ----------------------------- | ------------------------------------ |
+| Keys                         | Action                               |
+| ---------------------------- | ------------------------------------ |
 | <kbd>MAIN</kbd>+<kbd>u</kbd> | Scroll Lines up <sub>5 lines</sub>   |
 | <kbd>MAIN</kbd>+<kbd>d</kbd> | Scroll Lines down <sub>5 lines</sub> |
-| <kbd>PageUp</kbd>             | Scroll Page up                       |
-| <kbd>PageDown</kbd>           | Scroll Page down                     |
+| <kbd>PageUp</kbd>            | Scroll Page up                       |
+| <kbd>PageDown</kbd>          | Scroll Page down                     |
 
 &nbsp;
 
 #### Background Images
 
-| Keys                              | Action                       |
-| --------------------------------- | ---------------------------- |
+| Keys                             | Action                       |
+| -------------------------------- | ---------------------------- |
 | <kbd>MAIN</kbd>+<kbd>/</kbd>     | Select Random Image          |
 | <kbd>MAIN</kbd>+<kbd>,</kbd>     | Cycle to next Image          |
 | <kbd>MAIN</kbd>+<kbd>.</kbd>     | Cycle to previous Image      |

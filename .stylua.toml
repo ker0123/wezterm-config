@@ -2,6 +2,6 @@ syntax = "Lua54"
 column_width = 100
 line_endings = "Unix"
 indent_type = "Spaces"
-indent_width = 3
+indent_width = 4
 quote_style = "AutoPreferSingle"
 call_parentheses = "Always"
