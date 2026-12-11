@@ -34,12 +34,12 @@ M.setup = function()
             cells
                 :update_segment_text(2, GLYPH_KEY_TABLE)
                 :update_segment_text(3, ' ' .. string.upper(name))
-            res = cells:render_all()
+            res = cells:render({ 1, 2, 3, 4 })
         end
 
         if window:leader_is_active() then
             cells:update_segment_text(2, GLYPH_KEY):update_segment_text(3, ' ')
-            res = cells:render_all()
+            res = cells:render({ 1, 2, 3, 4 })
         end
         window:set_left_status(wezterm.format(res))
     end)

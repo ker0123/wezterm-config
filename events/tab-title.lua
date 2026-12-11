@@ -74,7 +74,7 @@ local ICON_PREFIX = {
 
 ---@enum UnseenOutputIcon
 local ICON_UNSEEN = {
-    cirlce = nf.fa_circle, --[[  ]]
+    circle = nf.fa_circle, --[[  ]]
 
     numbered_box_1 = nf.md_numeric_1_box_multiple, --[[ 󰼏 ]]
     numbered_box_2 = nf.md_numeric_2_box_multiple, --[[ 󰼐 ]]
@@ -190,6 +190,7 @@ local colors = {
 ---@param pct number
 local function _pct_to_frame(pct)
     local frame = math.floor(pct * #ICON_PROGRESS_PCT_FRAMES / 100)
+    frame = math.max(1, math.min(#ICON_PROGRESS_PCT_FRAMES, frame))
     return ICON_PROGRESS_PCT_FRAMES[frame]
 end
 
@@ -371,11 +372,11 @@ local function check_unseen_output(options, is_active, panes)
     local limit = 10
 
     if options.unseen_icon == 'circle' then
-        limit = 0
+        limit = 1
     end
 
     for _, pane in ipairs(panes) do
-        if count > limit then
+        if count >= limit then
             break
         end
 
