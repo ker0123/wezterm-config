@@ -12,11 +12,7 @@ return {
     underline_thickness = '1.5pt',
 
     -- cursor
-    animation_fps = 30,
-    cursor_blink_ease_in = 'EaseOut',
-    cursor_blink_ease_out = 'EaseOut',
-    default_cursor_style = 'BlinkingBlock',
-    cursor_blink_rate = 650,
+    default_cursor_style = 'SteadyBlock',
 
     -- color scheme
     colors = colors,
@@ -40,15 +36,15 @@ return {
 
     -- window
     window_padding = {
-        left = 0,
-        right = 0,
+        left = 4,
+        right = 4,
         top = 10,
         bottom = 7.5,
     },
     adjust_window_size_when_changing_font_size = false,
     window_close_confirmation = 'NeverPrompt',
     window_frame = {
-        active_titlebar_bg = '#090909',
+        active_titlebar_bg = '#11111b',
         -- font = fonts.font,
         -- font_size = fonts.font_size,
     },

@@ -1,4 +1,4 @@
--- A slightly altered version of catppucchin mocha
+-- Catppuccin Mocha
 -- stylua: ignore
 local mocha = {
     rosewater = '#f5e0dc',
@@ -24,7 +24,7 @@ local mocha = {
     surface2  = '#585b70',
     surface1  = '#45475a',
     surface0  = '#313244',
-    base      = '#1f1f28',
+    base      = '#1e1e2e',
     mantle    = '#181825',
     crust     = '#11111b',
 }
@@ -38,24 +38,24 @@ local colorscheme = {
     selection_bg = mocha.surface2,
     selection_fg = mocha.text,
     ansi = {
-        '#0C0C0C', -- black
-        '#C50F1F', -- red
-        '#13A10E', -- green
-        '#C19C00', -- yellow
-        '#0037DA', -- blue
-        '#881798', -- magenta/purple
-        '#3A96DD', -- cyan
-        '#CCCCCC', -- white
+        mocha.surface1, -- black
+        mocha.red,      -- red
+        mocha.green,    -- green
+        mocha.yellow,   -- yellow
+        mocha.blue,     -- blue
+        mocha.pink,     -- magenta
+        mocha.teal,     -- cyan
+        mocha.subtext1, -- white
     },
     brights = {
-        '#767676', -- black
-        '#E74856', -- red
-        '#16C60C', -- green
-        '#F9F1A5', -- yellow
-        '#3B78FF', -- blue
-        '#B4009E', -- magenta/purple
-        '#61D6D6', -- cyan
-        '#F2F2F2', -- white
+        mocha.surface2, -- black
+        mocha.red,      -- red
+        mocha.green,    -- green
+        mocha.yellow,   -- yellow
+        mocha.blue,     -- blue
+        mocha.pink,     -- magenta
+        mocha.teal,     -- cyan
+        mocha.subtext0, -- white
     },
     tab_bar = {
         background = 'rgba(0, 0, 0, 0.4)',
