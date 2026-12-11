@@ -16,14 +16,6 @@
 
 ### Features
 
-- [**Background Image Selector**](https://github.com/KevinSilvester/wezterm-config/blob/master/utils/backdrops.lua)
-
-  - Cycle images
-  - Fuzzy search for image
-  - Toggle background image
-
-  > See: [key bindings](#background-images) for usage
-
 - [**GPU Adapter Selector**](https://github.com/KevinSilvester/wezterm-config/blob/master/utils/gpu_adapter.lua)
 
   > :bulb: Only works if the [`front_end`](https://github.com/KevinSilvester/wezterm-config/blob/master/config/appearance.lua#L8) option is set to `WebGpu`.
@@ -344,18 +336,6 @@ They are named after the key position, not the actual key name.
 | <kbd>MAIN</kbd>+<kbd>d</kbd> | Scroll Lines down <sub>5 lines</sub> |
 | <kbd>PageUp</kbd>            | Scroll Page up                       |
 | <kbd>PageDown</kbd>          | Scroll Page down                     |
-
-&nbsp;
-
-#### Background Images
-
-| Keys                             | Action                       |
-| -------------------------------- | ---------------------------- |
-| <kbd>MAIN</kbd>+<kbd>/</kbd>     | Select Random Image          |
-| <kbd>MAIN</kbd>+<kbd>,</kbd>     | Cycle to next Image          |
-| <kbd>MAIN</kbd>+<kbd>.</kbd>     | Cycle to previous Image      |
-| <kbd>MAIN_BTM</kbd>+<kbd>/</kbd> | Fuzzy select Image           |
-| <kbd>MAIN</kbd>+<kbd>b</kbd>     | Toggle background focus mode |
 
 &nbsp;
 
