@@ -82,6 +82,9 @@ local keys = {
    -- tab: title
    { key = 'r',          mods = 'ALT',     action = act.EmitEvent('tabs.manual-update-tab-title') },
 
+   -- workspaces
+   { key = 'w',          mods = mod.MAIN_BTM,  action = act.EmitEvent('workspaces.switch') },
+
    -- panes --
    -- panes: split panes
    {
